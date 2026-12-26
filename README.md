@@ -1,6 +1,6 @@
 # Internship finder
 
-Last search: December 26, 2026. 22,198 jobs checked, 631 fit. The full list is in `data/roles.csv`, and setup steps are in `SETUP.md`.
+Last search: December 26, 2026. 22,197 jobs checked, 631 fit. The full list is in `data/roles.csv`, and setup steps are in `SETUP.md`.
 
 | Role | Company | Where | Can a sophomore apply? | Apply by |
 |---|---|---|---|---|
