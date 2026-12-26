@@ -1,0 +1,160 @@
+{
+  "lists": [
+    {
+      "repo": "suryavjay/waypoint-job-feed",
+      "file": "feed/jobs.json"
+    },
+    {
+      "repo": "dougal-paw/internships-2027",
+      "file": "internships.csv"
+    },
+    {
+      "repo": "coawp-com/US-Finance-Internships-2027",
+      "file": "listings.json"
+    },
+    {
+      "repo": "coawp-com/US-Business-Internships-2027",
+      "file": "listings.json"
+    },
+    {
+      "repo": "sifterfinance/finance-internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/summer-2027-internships-finance-law",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/private-equity-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/boston-finance-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/nyc-finance-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/asset-management-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/investment-banking-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/summer-2028-finance-internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/summer-2028-investment-banking-internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "leveragejobs/Finance-New-Grad-and-Internships-2027",
+      "file": "README.md"
+    },
+    {
+      "repo": "rezifi/summer-2027-internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "yt6363/summer-2027-internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "useno-app/internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "notify-careers/summer-2027-business-finance-internships-us",
+      "file": "README.md"
+    },
+    {
+      "repo": "notify-careers/off-season-2027-internships-us",
+      "file": "README.md"
+    },
+    {
+      "repo": "OpenJobLists/2027-Finance-Jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bpmcginley/internships-every-major",
+      "file": "fields/finance.md"
+    },
+    {
+      "repo": "bpmcginley/internships-every-major",
+      "file": "fields/real-estate.md"
+    }
+  ],
+  "keep_if_title_has": [
+    "investment bank|\\bm&a\\b|mergers|private equity|\\bpe\\b intern|private credit|direct lending|private debt|venture|leveraged|restructur|family office|growth equity|capital markets|acquisition|investment(s)? (analyst|intern|team|associate|summer|management|research|strategy)|investing|private (market|capital|investment)|secondar|special situation|corporate dev|corp dev|endowment|structured|securitiz|asset[- ]backed|summer analyst|deal|sponsor|valuation|transaction|debt|mezz|real estate (invest|priv|fin|acq|anal|intern|summer|equity|debt)|credit|fund (invest|finance|form)|investments?\\b|portfolio|merchant bank|advisory|equity (intern|analyst|research)|infrastructure (invest|fin)|project finance|structuring|strategic finance|latin america|latam"
+  ],
+  "must_look_like_internship": [
+    "intern|co-?op|summer|student|off-?cycle|fellow|apprentice|analyst program|externship"
+  ],
+  "skip_if_title_has": [
+    "\\bMBA\\b|ph\\.?d|account(ing|ant)|\\btax\\b|audit|actuar|claims|marketing|human res|payroll|software|engineer|developer|wealth|branch|teller|collections|accounts pay|clinical|nurse|legal|law |attorney|paralegal|data scien|machine learning|cyber|\\bIT\\b|recruit|social media|advertis|supply|warehouse|retail|graphic|content|sales intern|quant|trader|trading|insurance|underwriting (assist|intern)|appraisal|loan process|call center|property manage|leasing|construction|brand|influencer|talent|sponsorship|event|associate summer|summer associate|donor|philanthrop|grant|compliance|risk management|regulatory|full[- ]?time|returnship|mechanic|chemist|laborator|scientist|physician|medical|curriculum|teacher|tutor|ticket",
+    "user acquisition",
+    "talent acquisition",
+    "customer acquisition",
+    "2-year associate",
+    "student acquisition"
+  ],
+  "skip_places": [
+    "canada|, (ON|BC|AB|QC|MB|SK|NS|NB)\\b|toronto|vancouver|montreal|calgary|london|india|singapore|hong kong|germany|france|china|dublin|sydney|tokyo|mexico|luxembourg|poland|bangalore|mumbai|pune|gurgaon|amsterdam|madrid|paris|frankfurt|dubai"
+  ],
+  "already_applied": [
+    "^citi",
+    "deutsche",
+    "^moelis",
+    "evercore",
+    "liontree",
+    "^lazard",
+    "rbc",
+    "barclays",
+    "piper sandler",
+    "guggenheim",
+    "solomon",
+    "leerink",
+    "raine",
+    "houlihan",
+    "dodge",
+    "wells fargo",
+    "smbc",
+    "santander",
+    "mizuho",
+    "hsbc",
+    "lincoln international",
+    "ducera",
+    "rothschild",
+    "ft partners",
+    "perella",
+    "bessemer",
+    "harris williams",
+    "capstone",
+    "balbec",
+    "btg",
+    "hovde"
+  ],
+  "points": {
+    "private equity|growth equity|secondar": 6,
+    "private credit|direct lending|private debt|special situation|distress|structured|securitiz|asset[- ]backed": 7,
+    "family office": 8,
+    "real estate|acquisitions?\\b": 6,
+    "investment bank|m&a|mergers": 4,
+    "venture": 4,
+    "self[- ]storage": 10,
+    "sport": 4,
+    "latin|brazil|emerging market": 7,
+    "boston|cambridge, ma|, ma\\b": 4,
+    "miami|florida|, fl\\b": 3,
+    "ohio|, oh\\b|toledo|cleveland|columbus|cincinnati|detroit|, mi\\b": 4,
+    "new york|, ny\\b": 3,
+    "2027": 1
+  },
+  "smallest_score_to_email": 5,
+  "most_roles_per_email": 40
+}
