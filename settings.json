@@ -87,21 +87,61 @@
     {
       "repo": "bpmcginley/internships-every-major",
       "file": "fields/real-estate.md"
+    },
+    {
+      "repo": "nikhilc3/coop-finance",
+      "file": "data/jobs.json"
+    },
+    {
+      "repo": "bellavego/private-credit-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/venture-capital-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/restructuring-distressed-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/real-estate-finance-jobs",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/summer-2027-private-equity-internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/summer-2027-investment-banking-internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/summer-2027-real-estate-internships",
+      "file": "README.md"
+    },
+    {
+      "repo": "bellavego/sales-and-trading-jobs",
+      "file": "README.md"
     }
   ],
   "keep_if_title_has": [
-    "investment bank|\\bm&a\\b|mergers|private equity|\\bpe\\b intern|private credit|direct lending|private debt|venture|leveraged|restructur|family office|growth equity|capital markets|acquisition|investment(s)? (analyst|intern|team|associate|summer|management|research|strategy)|investing|private (market|capital|investment)|secondar|special situation|corporate dev|corp dev|endowment|structured|securitiz|asset[- ]backed|summer analyst|deal|sponsor|valuation|transaction|debt|mezz|real estate (invest|priv|fin|acq|anal|intern|summer|equity|debt)|credit|fund (invest|finance|form)|investments?\\b|portfolio|merchant bank|advisory|equity (intern|analyst|research)|infrastructure (invest|fin)|project finance|structuring|strategic finance|latin america|latam"
+    "investment bank|\\bm&a\\b|mergers|private equity|\\bpe\\b intern|private credit|direct lending|private debt|venture|leveraged|restructur|family office|growth equity|capital markets|acquisition|investment(s)? (analyst|intern|team|associate|summer|management|research|strategy)|investing|private (market|capital|investment)|secondar|special situation|corporate dev|corp dev|endowment|structured|securitiz|asset[- ]backed|summer analyst|deal|sponsor|valuation|transaction|debt|mezz|real estate (invest|priv|fin|acq|anal|intern|summer|equity|debt)|credit|fund (invest|finance|form)|investments?\\b|portfolio|merchant bank|advisory|equity (intern|analyst|research)|infrastructure (invest|fin)|project finance|structuring|strategic finance|latin america|latam|sales (and|&) trading|global markets|corporate development"
   ],
   "must_look_like_internship": [
     "intern|co-?op|summer|student|off-?cycle|fellow|apprentice|analyst program|externship"
   ],
   "skip_if_title_has": [
-    "\\bMBA\\b|ph\\.?d|account(ing|ant)|\\btax\\b|audit|actuar|claims|marketing|human res|payroll|software|engineer|developer|wealth|branch|teller|collections|accounts pay|clinical|nurse|legal|law |attorney|paralegal|data scien|machine learning|cyber|\\bIT\\b|recruit|social media|advertis|supply|warehouse|retail|graphic|content|sales intern|quant|trader|trading|insurance|underwriting (assist|intern)|appraisal|loan process|call center|property manage|leasing|construction|brand|influencer|talent|sponsorship|event|associate summer|summer associate|donor|philanthrop|grant|compliance|risk management|regulatory|full[- ]?time|returnship|mechanic|chemist|laborator|scientist|physician|medical|curriculum|teacher|tutor|ticket",
+    "\\bMBA\\b|ph\\.?d|account(ing|ant)|\\btax\\b|audit|actuar|claims|marketing|human res|payroll|software|engineer|developer|wealth|branch|teller|collections|accounts pay|clinical|nurse|legal|law |attorney|paralegal|data scien|machine learning|cyber|\\bIT\\b|recruit|social media|advertis|supply|warehouse|retail|graphic|content|sales intern|quant|insurance|underwriting (assist|intern)|appraisal|loan process|call center|property manage|leasing|construction|brand|influencer|talent|sponsorship|event|associate summer|summer associate|donor|philanthrop|grant|compliance|risk management|regulatory|full[- ]?time|returnship|mechanic|chemist|laborator|scientist|physician|medical|curriculum|teacher|tutor|ticket",
     "user acquisition",
     "talent acquisition",
     "customer acquisition",
     "2-year associate",
-    "student acquisition"
+    "student acquisition",
+    "\\(f/m/d\\)|\\(m/w/d\\)|\\(m/f/d\\)|\\(w/m/d\\)|\\(h/f\\)|praktik|stagiaire",
+    "part[- ]?time tutor|relationship banker|teller|treasury analyst intern",
+    "2026",
+    "sourcing intern(?!.*equity)|strategic sourcing|hardware sourcing"
   ],
   "skip_places": [
     "canada|, (ON|BC|AB|QC|MB|SK|NS|NB)\\b|toronto|vancouver|montreal|calgary|london|india|singapore|hong kong|germany|france|china|dublin|sydney|tokyo|mexico|luxembourg|poland|bangalore|mumbai|pune|gurgaon|amsterdam|madrid|paris|frankfurt|dubai"
@@ -137,7 +177,52 @@
     "capstone",
     "balbec",
     "btg",
-    "hovde"
+    "hovde",
+    "greenhill",
+    "scotiabank",
+    "royal bank of canada",
+    "biomed",
+    "asb real|saul comp|bfsaul",
+    "raymond james",
+    "^cibc",
+    "^td\\b|td securities",
+    "mufg|mitsubishi",
+    "macquarie",
+    "baird",
+    "william blair",
+    "cantor",
+    "texas capital",
+    "tidal partners",
+    "^bmo",
+    "bnp",
+    "ensis",
+    "pmcf|plante moran",
+    "bdo cap",
+    "union square advisors",
+    "qatalyst",
+    "stifel",
+    "^mgg",
+    "insight partners",
+    "aq technology",
+    "agricole",
+    "cyprium",
+    "first analysis",
+    "shields",
+    "perennial capital",
+    "hammes",
+    "harris associates",
+    "robinhood",
+    "^kkr",
+    "areta",
+    "siuma",
+    "devoe",
+    "tinsley park",
+    "huntington",
+    "brattle",
+    "mather group",
+    "anima capital",
+    "mastercraft",
+    "j\\.?p\\.? ?morgan"
   ],
   "points": {
     "private equity|growth equity|secondar": 6,
@@ -156,5 +241,87 @@
     "2027": 1
   },
   "smallest_score_to_email": 5,
-  "most_roles_per_email": 40
+  "most_roles_per_email": 40,
+  "watch_boards": [
+    {
+      "name": "J.P. Morgan",
+      "host": "jpmc.fa.oraclecloud.com",
+      "site": "CX_1001",
+      "search": [
+        "2028 Global Investment Banking",
+        "2028 Latin America",
+        "2028 Summer Analyst"
+      ],
+      "title_has": "2028.*(investment banking|latin america|latam|corporate banking|capital markets)",
+      "title_skips": "full[- ]time|tokyo|japan|london|emea|hong kong|india|singapore|australia|paris|frankfurt|mba|associate",
+      "place_has": "united states|new york|los angeles|houston|chicago|san francisco"
+    }
+  ],
+  "always_show_companies": [
+    "\\brmr\\b",
+    "asb real",
+    "saul comp|bfsaul",
+    "welltower",
+    "tiaa|nuveen",
+    "heritage hold",
+    "biomed realty",
+    "charlesbank",
+    "silversmith",
+    "audax",
+    "summit partners",
+    "berkshire partners",
+    "hercules cap",
+    "massmutual ventures",
+    "brookfield",
+    "extra space|public storage|cubesmart|storage",
+    "prime group|goprime",
+    "family office",
+    "^inter$|banco inter",
+    "teamworthy",
+    "longfellow",
+    "davis compan",
+    "longpoint",
+    "rockpoint",
+    "\\baew\\b",
+    "ta realty",
+    "cabot prop",
+    "beacon capital",
+    "\\bbxp\\b",
+    "hudson advisors",
+    "morning calm",
+    "bridge investment",
+    "bridgeinvest",
+    "standard bank",
+    "suffolk"
+  ],
+  "i_graduate": 2029,
+  "my_gpa": 3.71,
+  "postings_to_open": 120,
+  "postings_to_recheck": 80,
+  "linkedin_and_indeed": {
+    "on": true,
+    "sites": [
+      "linkedin",
+      "indeed"
+    ],
+    "hours_back": 72,
+    "results_each": 25,
+    "seconds_between": 4,
+    "search": [
+      "private equity intern",
+      "private credit intern",
+      "venture capital intern",
+      "family office intern",
+      "investment banking summer analyst",
+      "M&A intern",
+      "search fund intern",
+      "independent sponsor intern",
+      "restructuring intern",
+      "real estate private equity intern",
+      "real estate acquisitions intern",
+      "sports investment intern",
+      "corporate development intern",
+      "latin america investment intern"
+    ]
+  }
 }
