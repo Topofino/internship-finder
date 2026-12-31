@@ -1,31 +1,31 @@
 # Internship finder
 
-Last search: December 30, 2026. 26,131 jobs checked, 952 fit. The full list is in `data/roles.csv`, and setup steps are in `SETUP.md`.
+Last search: December 31, 2026. 26,490 jobs checked, 968 fit. The full list is in `data/roles.csv`, and setup steps are in `SETUP.md`.
 
 | Role | Company | Where | Can a sophomore apply? | Apply by |
 |---|---|---|---|---|
 | [2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815231) | J.P. Morgan | New York, NY | Yes | Not shown |
-| [2028 Investment Banking Summer Analyst, Secondary Advisory Group](https://jefferies.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/2049-2028-Investment-Banking-Summer-Analyst-Program-Dallas-Secondary-Advisory-Group/en-GB) | Jefferies | Dallas, TX | Yes | Not shown |
-| [2028 Investment Banking Summer Analyst – Secondary Capital Advisory](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Secondary-Capital-Advisory_R-100812) | Piper Sandler | New York, NY | Yes, needs a 3.5 GPA | Not shown |
+| [2028 Investment Banking Summer Analyst – Secondary Capital Advisory](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Secondary-Capital-Advisory_R-100812) | Piper Sandler | New York, NY | Yes | Not shown |
 | [2028 Summer Analyst - Restructuring & Special Situations](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Restructuring---Special-Situations_R0003624-2) | PJT Partners | New York, NY | Yes | Not shown |
 | [2028 Investment Banking Summer Analyst, Secondary Advisory](https://job-boards.greenhouse.io/williamblair/jobs/5279425007) | William Blair | New York, NY | Yes, needs a 3.5 GPA | Not shown |
 | [Secondaries & Primaries Intern – Summer 2028 I NYC](https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2028-I-NYC_JR1002267) | Ardian | New York, NY | Yes | Not shown |
+| [2028 Blackstone Real Estate Partners Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Real-Estate-Partners-Summer-Analyst_46937) | Blackstone | New York, NY | Yes | Not shown |
 | [2028 Summer Analyst – Park Hill Real Estate](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Park-Hill-Real-Estate_R0003632) | PJT Partners | New York, NY | Yes | Not shown |
 | [Real Estate Intern, Acquisitions– Summer 2028](https://sculptor.wd12.myworkdayjobs.com/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Acquisitions--Summer-2028_JR1104) | Sculptor Capital | New York, NY | Yes | Not shown |
 | [Real Estate Intern, Asset Management– Summer 2028](https://sculptor.wd12.myworkdayjobs.com/Sculptor_External_Career_Site/job/New-York-NY/Real-Estate-Intern--Asset-Management--Summer-2028_JR1105) | Sculptor Capital | New York, NY | Yes | Not shown |
 | [2028 Investment Banking Summer Analyst - Sports & Entertainment](https://cibc.wd3.myworkdayjobs.com/campus/job/New-York-NY/XMLNAME-2028-Investment-Banking-Summer-Analyst---Sports---Entertainment_2626126) | CIBC | New York, NY | Yes | Jan 15 |
+| [Global Real Estate Operations Intern](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307977004) | Dalio Family Office | Westport, CT | Check | Not shown |
 | [2028 / Americas / New York / Investment Banking, Capital Solutions Group / Summer Analyst](https://higher.gs.com/roles/189897) | Goldman Sachs | New York, NY | Yes | Not shown |
 | [2028 / Americas / New York / Investment Banking, Classic / Summer Analyst](https://higher.gs.com/roles/189903) | Goldman Sachs | New York, NY | Yes | Not shown |
 | [Graham Partners / Private Equity Fast Track Two-Year Internship, 2027 & 2028 Summer Analys](https://www.bellavego.com/jobs/graham-partners-graham-partners-private-equity-fast-track-two-year-internship-2027-202-4f885e6) | Graham Partners | Newtown Square, PA | Yes | Not shown |
 | [2028 Summer Financial Analyst - Capital Solutions (Class of 2029) - New York Private Debt ](https://www.bellavego.com/jobs/houlihan-lokey-2028-summer-financial-analyst-capital-solutions-class-of-2029-new-york-8e822dd) | Houlihan Lokey | New York, NY | Yes | Not shown |
 | [Sophomore Analyst – Latin America Advisory, Intern](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815231) | JPMorgan Chase | New York City, NY | Yes | Not shown |
-| [Mergers & Acquisitions, Intern](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014737) | Kroll | New York City, NY | Check | Not shown |
+| [Intern, Mergers & Acquisitions](https://www.linkedin.com/jobs/view/4505327306) | Kroll | New York, NY, USA | Check | Not shown |
 | [Mergers and Acquisitions Intern](https://oscarhealth.com/careers/jobs?gh_jid=8414269) | Oscar Health | New York, New York, United States | Check | Not shown |
 | [Secondaries & Primaries Intern - Summer 2028 / SF](https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2028---SF_JR1002268) | Ardian | San Francisco, CA | Yes | Not shown |
 | [2028 Summer Financial Analyst – Secondaries & Directs Advisory Groups (Class of 2029) - We](https://hl.wd1.myworkdayjobs.com/Campus/job/West-Palm-Beach-FL-USA/XMLNAME-2028-Summer-Financial-Analyst---Secondaries---Directs-Advisory-Groups--Class-of-2029----West-Palm-Beach_R3854) | Houlihan Lokey | West Palm Beach, FL | Yes | Not shown |
 | [Securitization Intern - Summer 2027](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/detroit-mi/securitization-intern---summer-2027_r-084949) | Rocket Companies | Detroit, MI | Check | Not shown |
 | [2028 Special Situations Summer Analyst](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Special-Situations-Summer-Analyst_REQ_108440) | Bain Capital | Boston, MA | Check | Not shown |
-| [Summer Analyst, Special Situations Investing](https://www.bellavego.com/jobs/bain-capital-via-growth-equity-interview-summer-analyst-special-situations-investing-6cd04b0) | Bain Capital | Boston, MA | Check | Not shown |
 | [Special Situations Summer Analyst Intern](https://simplify.jobs/jobs/click/c6f4a3cf-89ef-46c9-8841-7ef522f02d6e) | Bain Capital | Boston, MA, USA | Check | Not shown |
 | [2027 Internship Program: Investment Banking (Real Estate)](https://www.bellavego.com/jobs/cantor-fitzgerald-2027-internship-program-investment-banking-real-estate-7d89211) | Cantor Fitzgerald | New York, NY | Check | Not shown |
 | [Data & AI Intern](https://go.vansh.nyc/29x) | Dalio Family Office | New York, NY | Check | Not shown |
@@ -47,15 +47,13 @@ Last search: December 30, 2026. 26,131 jobs checked, 952 fit. The full list is i
 | [2028 Private Equity Deal Summer Analyst Intern](https://simplify.jobs/jobs/click/5e856fb2-f8ff-4f4e-9eb9-1372aee9f511) | Audax Private Equity | Boston, MA, USA; San Francisco, CA, USA | Check | Not shown |
 | [2028 Real Estate Summer Analyst](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Real-Estate-Summer-Analyst_REQ_108454) | Bain Capital | Boston, MA | Check | Not shown |
 | [2028 Summer Analyst, Path into Private Equity](https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1) | Bain Capital | Boston, MA | Check | Not shown |
-| [Summer Analyst, Private Equity](https://www.bellavego.com/jobs/bain-capital-via-growth-equity-interview-summer-analyst-private-equity-12318a8) | Bain Capital | Boston, MA | Check | Not shown |
-| [Summer Analyst, Real Estate Investing](https://www.bellavego.com/jobs/bain-capital-via-growth-equity-interview-summer-analyst-real-estate-investing-895c2f1) | Bain Capital | Boston, MA | Check | Not shown |
 | [Real Estate Summer Analyst Intern](https://simplify.jobs/jobs/click/1d8af9d8-2777-49bf-9739-db2b7c7caf6c) | Bain Capital | Boston, MA, USA | Check | Not shown |
 | [Internship - Investment Banking Analyst, Debt Advisory, New York and Chicago (Summer 2028)](https://baird.wd1.myworkdayjobs.com/Careers/job/NY-New-York/Internship---Investment-Banking-Analyst--Debt-Advisory--New-York-and-Chicago--Summer-2028-_R20261397-1) | Baird | Multiple | Yes | Not shown |
 | [Investment Banking – Real Estate, Intern](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250462) | Cantor Fitzgerald | New York City, NY | Check | Not shown |
 | [2028 Investment Banking Summer Analyst - Energy and Infrastructure](https://cibc.wd3.myworkdayjobs.com/campus/job/New-York-NY/XMLNAME-2028-Investment-Banking-Summer-Analyst---Energy-and-Infrastructure_2626495-1) | CIBC | New York, NY | Yes | Not shown |
 | [2028 Investment Banking Summer Analyst - Industrials](https://cibc.wd3.myworkdayjobs.com/campus/job/New-York-NY/XMLNAME-2028-Investment-Banking-Summer-Analyst---Industrials_2625500) | CIBC | New York, NY | Yes | Jan 15 |
 | [Banking - Investment Banking – LatAm Summer Analyst, New York City - US, 2028](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Banking---Investment-Banking---LatAm-Summer-Analyst--New-York-City---US--2028_261012453) | Citi | New York, NY | Yes | Not shown |
-| [Banking - Investment Banking, Summer Analyst, New York - US 2028](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Banking---Investment-Banking--Summer-Analyst--New-York---US-2028_261013038) | Citi | New York, NY | Yes, needs a 3.5 GPA | Not shown |
+| [Banking - Investment Banking, Summer Analyst, New York - US 2028](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Banking---Investment-Banking--Summer-Analyst--New-York---US-2028_261013038) | Citi | New York, NY | Yes | Not shown |
 | [Pre-College Instructor, Real Estate Finance & Development (On-Campus), Summer 2027](https://jobs.smartrecruiters.com/ColumbiaUniversity1/744000164134198) | Columbia University | New York, NY, United States | Check | Not shown |
 | [Analyst, Investment & Acquisitions (Summer/Fall 2027)](https://www.bellavego.com/jobs/desri-analyst-investment-acquisitions-summer-fall-2027-4a04ea9) | DESRI | New York, NY | Check | Not shown |
 | [Structured Finance Intern](https://simplify.jobs/jobs/click/d9016586-9b08-43b5-9f2d-aac940d987e3) | Ernst & Young | Houston, TX, USA; New York, NY, USA | Check | Not shown |
@@ -75,16 +73,15 @@ Last search: December 30, 2026. 26,131 jobs checked, 952 fit. The full list is i
 | [2028 Summer Analyst, Investment Banking - New York City](https://moelis-careers.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/510-2028-Summer-Analyst-Investment-Banking-New-York-City/en-GB) | Moelis & Company | New York, NY | Yes | Not shown |
 | [2028 Summer Analyst, Investment Banking - Private Capital Advisory Co-Invest - New York Ci](https://moelis-careers.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/514-2028-Summer-Analyst-Investment-Banking-Private-Capital-Advisory-Co-Invest-New-York-City/en-GB) | Moelis & Company | New York, NY | Yes | Not shown |
 | [2028 Corporate, Investment Banking and Markets (CIB&M) Summer Analyst Program - GCIB / New](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/New-York-NY/XMLNAME-2028-Corporate--Investment-Banking-and-Markets--CIB-M--Summer-Analyst-Program---GCIB---New-York_10081023-WD-1) | MUFG | New York, NY | Yes | Not shown |
-| [2028 Investment Banking Summer Analyst – Capital Solutions](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Capital-Solutions_R-100813) | Piper Sandler | New York, NY | Yes, needs a 3.5 GPA | Not shown |
+| [2028 Investment Banking Summer Analyst – Capital Solutions](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Capital-Solutions_R-100813) | Piper Sandler | New York, NY | Yes | Not shown |
 | [2028 Investment Banking Summer Analyst – New York, NY](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---New-York--NY_R-100785) | Piper Sandler | New York, NY | Yes | Not shown |
-| [2028 Investment Banking Summer Analyst – Private Funds Group](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Private-Funds-Group_R-100811) | Piper Sandler | New York, NY | Yes, needs a 3.5 GPA | Not shown |
+| [2028 Investment Banking Summer Analyst – Private Funds Group](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Campus-Recruiting---2028-Investment-Banking-Summer-Analyst---Private-Funds-Group_R-100811) | Piper Sandler | New York, NY | Yes | Not shown |
 | [Summer Analyst – Restructuring & Special Situations](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/New-York/XMLNAME-2028-Summer-Analyst---Restructuring---Special-Situations_R0003624-2) | PJT Partners | New York City, NY | Check | Not shown |
 | [2028 Summer Analyst - Strategic Advisory (Boston)](https://pjtpartners.wd1.myworkdayjobs.com/Students/job/Boston/XMLNAME-2028-Summer-Analyst---Strategic-Advisory--Boston-_R0003626) | PJT Partners | Boston, MA | Yes | Not shown |
-| [2028 Global Investment Banking Summer Analyst, New York](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/New-York-New-York-United-States-of-America/XMLNAME-2028-Capital-Markets--Global-Investment-Banking-Summer-Analyst_R-0000191661) | RBC Capital Markets | New York, NY | Yes | Not shown |
 | [2028 Investment Banking Summer Analyst, New York City](https://jobs.scotiabank.com/job/New-York-City-2028-Investment-Banking-Summer-Analyst%2C-New-York-City-NY-10001/608765317/) | Scotiabank | New York, NY | Yes | Feb 19 |
 | [Internship - Credit & Structured Finance, Market Risk](https://careers.societegenerale.com/en/job-offers/internship-credit-structured-finance-market-risk-26000KRU-en) | Societe Generale | New York, NY | Check | Not shown |
 | [2028 Investment Banking Summer Analyst Program - Distribution Group - Tampa](https://job-boards.greenhouse.io/solomonpartnersstudentsgraduates/jobs/4733014006) | Solomon Partners | Tampa, FL | Yes, needs a 3.5 GPA | Not shown |
-| [2028 Investment Banking Summer Analyst Program - New York](https://job-boards.greenhouse.io/solomonpartnersstudentsgraduates/jobs/4716102006) | Solomon Partners | New York, NY | Yes | Not shown |
+| [2028 Investment Banking Summer Analyst Program - New York](https://job-boards.greenhouse.io/solomonpartnersstudentsgraduates/jobs/4716102006) | Solomon Partners | New York, NY | Yes, needs a 3.5 GPA | Not shown |
 | [Private Debt Summer Senior Associate](https://www.stepstonegroup.com/current-opportunities/?gh_jid=8337366) | StepStone Group | New York City, NY | Check | Not shown |
 | [Co-op, Venture Capital / Growth Equity Investing](https://www.bellavego.com/jobs/susquehanna-international-group-via-grow-co-op-venture-capital-growth-equity-investing-f426253) | Susquehanna International Group | Bala-Cynwyd | Check | Not shown |
 | [SGE Venture Capital / Growth Equity Co-op with Drexel University](https://careers-sig.icims.com/jobs/11674/job) | Susquehanna International Group | Lower Merion Township, PA | Check | Not shown |
@@ -100,9 +97,14 @@ Last search: December 30, 2026. 26,131 jobs checked, 952 fit. The full list is i
 | [Real Estate Debt Strategies Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst_46886) | Blackstone | New York City, NY | Check | Not shown |
 | [Real Estate ICS Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Real-Estate-ICS-Summer-Analyst_46770) | Blackstone | New York City, NY | Check | Not shown |
 | [Real Estate Partners Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Real-Estate-Partners-Summer-Analyst_46937) | Blackstone | New York City, NY | Check | Not shown |
+| [Summer Analyst – Private Equity Infrastructure](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Private-Equity-Infrastructure--Summer-Analyst_46763) | Blackstone | New York City, NY | Check | Not shown |
 | [2028 Blackstone BXPE Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-BXPE-Summer-Analyst_46780) | Blackstone | New York, NY | Yes | Not shown |
 | [2028 Blackstone Private Equity (BCP), Summer Analyst – New York/ San Francisco](https://www.linkedin.com/jobs/view/4505590833) | Blackstone | New York, NY, USA | Check | Not shown |
 | [2028 Blackstone Real Estate Core+ Summer Analyst](https://www.linkedin.com/jobs/view/4505596630) | Blackstone | New York, NY, USA | Check | Not shown |
+| [Private Equity Summer Analyst Intern](https://simplify.jobs/jobs/click/31f0494d-1acd-4b1e-af13-34ab2fca100d) | Blackstone | San Francisco, CA, USA; New York, NY, US | Check | Not shown |
+| [Real Estate Institutional Client Solutions Summer Analyst Intern](https://simplify.jobs/jobs/click/b95a0c80-2de0-4a03-8b04-4ec4c8b99e01) | Blackstone | New York, NY, USA | Check | Not shown |
+| [Real Estate Summer Analyst Intern](https://simplify.jobs/jobs/click/0d0b1241-b198-46a0-9d24-67c294d7e6f4) | Blackstone | New York, NY, USA | Check | Not shown |
+| [Global Strategic Planning Intern - Summer 2027](https://www.linkedin.com/jobs/view/4507550038) | Dalio Family Office | Westport, CT, USA | Check | Not shown |
 | [2028 / Americas / New York / FICC and Equities, Sales and Trading / Summer Analyst](https://higher.gs.com/roles/189896) | Goldman Sachs | New York, NY | Yes | Not shown |
 | [2028 / Americas / New York / Global Investment Research Division, Equity Research / Summer](https://higher.gs.com/roles/189919) | Goldman Sachs | New York, NY | Yes | Not shown |
 | [2028 / Americas / West Palm Beach / FICC and Equities, Sales and Trading / Summer Analyst](https://higher.gs.com/roles/189858) | Goldman Sachs | West Palm Beach, FL | Yes | Not shown |
@@ -116,6 +118,7 @@ Last search: December 30, 2026. 26,131 jobs checked, 952 fit. The full list is i
 | [Real Estate Intern, Acquisitions (NY-based, London Track) - Summer 2028 ·](https://www.bellavego.com/jobs/sculptor-real-estate-intern-acquisitions-ny-based-london-track-summer-2028-8e44690) | Sculptor | New York, NY +1 | Check | Apr 16 |
 | [Real Estate Intern, Asset Management - Summer 2028 ·](https://www.bellavego.com/jobs/sculptor-real-estate-intern-asset-management-summer-2028-2b4c7d2) | Sculptor | New York, NY | Check | Apr 16 |
 | [Real Estate Intern](https://simplify.jobs/jobs/click/ed2a48ee-dfc4-46d8-993e-f62272ee8188) | Sculptor Capital Management | London, UK; New York, NY, USA | Check | Not shown |
+| [2028 Global Markets Summer Analyst Program (Freshmen Applicants) - New York](https://www.linkedin.com/jobs/view/4507357907) | Societe Generale | New York, NY, USA | Yes | Not shown |
 | [Summer Real Estate Intern](https://www.bellavego.com/jobs/townhouse-partners-summer-real-estate-intern-846fa15) | Townhouse Partners | New York, NY | Check | Not shown |
 | [Commercial Real Estate Summer Intern](https://www.bellavego.com/jobs/transwestern-commercial-real-estate-summer-intern-5930006) | Transwestern | Washington, Miami, Atlanta | Check | Not shown |
 | [Commercial Real Estate Summer Intern](https://transwestern.wd1.myworkdayjobs.com/TWCareers/job/Miami-FL/Commercial-Real-Estate-Summer-Intern_R0006490) | Transwestern Commercial Services | Miami, FL · Atlanta, GA · Washington, DC | Check | Not shown |
@@ -133,7 +136,6 @@ Last search: December 30, 2026. 26,131 jobs checked, 952 fit. The full list is i
 | [2027 Investment Internship (US)](https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5260165007) | Verition Group | 5 locations Chicago, IL Norwalk, CT Miam | Check | Not shown |
 | [Summer Analyst, Investment Venture Strategy](https://www.bellavego.com/jobs/advantage-capital-via-growth-equity-inte-summer-analyst-investment-venture-strategy-b521314) | Advantage Capital | New York, NY | Check | Not shown |
 | [Summer Analyst Intern](https://simplify.jobs/jobs/click/0ecf7446-f5c3-436c-bacd-2c7cc46a8990) | Analysis Group | Boston, MA, USA; Los Angeles, CA, USA; N | Check | Not shown |
-| [Intern, Frontier Venture Strategy](https://www.bellavego.com/jobs/andreessen-horowitz-via-growth-equity-in-intern-frontier-venture-strategy-4a49d0e) | Andreessen Horowitz | New York, NY | Check | Not shown |
 | [Secondaries & Primaries Intern - Summer 2027 / SF](https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2027---SF_JR1001962) | Ardian | San Francisco, CA | Check | Not shown |
 | [Investment Banking Summer Analyst Intern](https://simplify.jobs/jobs/click/3deed002-5f51-4fe3-933e-b1b632b33fbf) | Bank of Montreal | Chicago, IL, USA; New York, NY, USA | Check | Not shown |
 | [Investment Banking Intern](https://simplify.jobs/jobs/click/842e93bf-4705-4050-a953-8ca736d4de2a) | Bank of Montreal | New York, NY, USA | Check | Not shown |
@@ -149,11 +151,9 @@ Last search: December 30, 2026. 26,131 jobs checked, 952 fit. The full list is i
 | [Investment Banking Intern](https://simplify.jobs/jobs/click/578c86cc-d62e-46e6-8a4d-23441dcc3303) | Ernst & Young | San Francisco, CA, USA; New York, NY, US | Check | Not shown |
 | [Capital Markets Advisory: Structured Capital Solutions Summer Analyst Intern](https://simplify.jobs/jobs/click/3298175d-acb3-4322-91ab-6ead8464b323) | Evercore | New York, NY, USA | Check | Not shown |
 | [2027 ComEd Real Estate Intern](https://careers-comed.icims.com/jobs/38664/job) | Exelon | Oakbrook Terrace, IL | Check | Not shown |
-| [Investment Banking Associate Intern](https://simplify.jobs/jobs/click/645b9630-4f05-4f5c-a82f-f5b1388f70cf) | Financial Technology Partners | San Francisco, CA, USA; New York, NY, US | Check, needs a 3.5 GPA | Not shown |
+| [Investment Banking Associate Intern](https://simplify.jobs/jobs/click/645b9630-4f05-4f5c-a82f-f5b1388f70cf) | Financial Technology Partners | San Francisco, CA, USA; New York, NY, US | Check | Not shown |
 | [2028 Summer Analyst, Investment Banking (San Francisco)](https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8929161002) | FT Partners | San Francisco, CA | Yes | Not shown |
 | [Ventures, Intern](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266798004) | Galaxy | New York City, NY | Check | Not shown |
-| [Intern, Ventures Investing](https://www.bellavego.com/jobs/galaxy-via-growth-equity-interview-guide-intern-ventures-investing-7b1e659) | Galaxy | New York, NY | Check | Not shown |
-| [Private Equity Investment Team 2027 Summer Analyst / (Rising Senior, Class of 2028)](https://www.bellavego.com/jobs/graham-partners-private-equity-investment-team-2027-summer-analyst-rising-senior-class-08551fe) | Graham Partners | Newtown Square, PA | Check | Not shown |
 
 ## Lists that didn't load today
 
