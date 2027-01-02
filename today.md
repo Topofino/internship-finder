@@ -1,28 +1,34 @@
 ## Dates coming up
 
-- **LLR Partners** (private equity case competition) closes **in 2 days**, 2027-01-03. Teams of four
-- **Audax Group** (2028 private debt) closes **in 3 days**, 2027-01-04. This is when it closed last year
-- **Arena Investors** (2028 special situations) usually opens **in 3 days**, 2027-01-04.
-- **Blackstone** (2028, all groups) usually opens **in 3 days**, 2027-01-04.
-- **Brown Gibbons Lang** (2028 investment banking) usually opens **in 3 days**, 2027-01-04. Started in Cleveland
-- **KKR** (2028, all groups) usually opens **in 3 days**, 2027-01-04.
-- **Morgan Stanley** (2028) usually opens **in 3 days**, 2027-01-04.
-- **Nomura** (2028) usually opens **in 3 days**, 2027-01-04.
-- **UBS** (2028) usually opens **in 3 days**, 2027-01-04.
+- **LLR Partners** (private equity case competition) closes **tomorrow**, 2027-01-03. Teams of four
+- **Audax Group** (2028 private debt) closes **in 2 days**, 2027-01-04. This is when it closed last year
+- **PSP Investments** (2028 credit) usually opens **in 3 days**, 2027-01-05. Up for 3 weeks last year
 
 ## New today
 
 | Role | Company | Where | Can a sophomore apply? | Apply by |
 |---|---|---|---|---|
-| [Latin America Investment Banking Summer Analyst Program - 2028](https://www.linkedin.com/jobs/view/4506762985) | Bank of America | New York, NY, USA | Check | Not shown |
-| [Investment Banking Summer Analyst – Emerging Markets LatAm](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189900) | Goldman Sachs | New York City, NY | Check | Not shown |
-| [Communications Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307420004) | Dalio Family Office | New York, NY; Westport, Connecticut, Uni | Yes | Not shown |
-| [2028 Investment Banking Summer Analyst – Industry Coverage & Real Estate Investment Bankin](https://www.linkedin.com/jobs/view/4507855623) | Truist | Atlanta, GA, USA | Check | Not shown |
-| [Private Equity Infrastructure Summer Analyst Intern](https://simplify.jobs/jobs/click/3e5a44b0-c82c-41ff-bda0-8175bbece724) | Blackstone | New York, NY, USA | Check | Not shown |
-| [Programs and Operations Intern - Summer 2027](https://job-boards.greenhouse.io/dforeferrals/jobs/6307425004) | Dalio Family Office | Westport, CT | Check, needs a 3.2 GPA | Not shown |
-| [2028 global markets summer analyst program freshmen applicants new york](https://careers.societegenerale.com/en/job-offers/2028-global-markets-summer-analyst-program-freshmen-applicants-new-york-26000OF4-en) | Societe Generale | New York, NY | Yes | Not shown |
-| [2028 global markets summer analyst program sophomore applicants new york](https://careers.societegenerale.com/en/job-offers/2028-global-markets-summer-analyst-program-sophomore-applicants-new-york-26000OF5-en) | Societe Generale | New York, NY | Yes | Not shown |
-| [Investment Banking Summer Analyst – TripleTree, Intern](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bloomington-MN/Investment-Banking-Summer-Internship-Analyst---TripleTree---Summer-2028_R1006810-1) | Capital One | Bloomington, MN; New York City, NY | Yes | Not shown |
-| [Investment Banking Analyst Intern](https://simplify.jobs/jobs/click/d79f0628-70fd-45fa-ac59-6fde2aff1701) | Capital One | Bloomington, MN, USA; New York, NY, USA | Yes | Not shown |
-| [Summer Analyst – Investment Banking Classic](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189903) | Goldman Sachs | New York City, NY | Check | Not shown |
-| [Summer Analyst – Investment Banking, Capital Solutions Group](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189897) | Goldman Sachs | New York City, NY | Check | Not shown |
+| [2028 Blackstone Private Equity Infrastructure, Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Private-Equity-Infrastructure--Summer-Analyst_46763) | Blackstone | New York, NY | Yes | Not shown |
+| [Structured Finance Banking Summer Analyst Program – 2028](https://careers.bankofamerica.com/en-us/students/job-detail/15374/structured-finance-banking-summer-analyst-program-x2013-2028-multiple-locations) | Bank of America | Multiple | Yes | Not shown |
+| [2028 Investment Banking Summer Analyst Program (United States)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22573-2028-Investment-Banking-Summer-Analyst-Program-United-States/en-GB) | Morgan Stanley | New York, NY | Yes | Not shown |
+| [2028 Investment Banking Summer Analyst Program - New York](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1586-2028-Investment-Banking-Summer-Analyst-Program-New-York/en-GB) | Nomura | New York, NY | Yes | Not shown |
+| [2028 Investment Banking Summer Analyst Program - San Francisco](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1585-2028-Investment-Banking-Summer-Analyst-Program-San-Francisco/en-GB) | Nomura | San Francisco, CA | Yes | Not shown |
+| [Global Infrastructure & Sustainable Finance Summer Analyst Program - 2028](https://careers.bankofamerica.com/en-us/students/job-detail/15355/global-infrastructure-sustainable-finance-summer-analyst-program-2028-new-york-new-york-united-states) | Bank of America | New York, NY | Yes | Not shown |
+| [Global Markets Sales & Trading Rotational Summer Analyst Program - 2028](https://careers.bankofamerica.com/en-us/students/job-detail/15367/global-markets-sales-trading-rotational-summer-analyst-program-2028-new-york-new-york-united-states) | Bank of America | New York, NY | Yes | Not shown |
+| [Global Research Summer Analyst Program - 2028](https://careers.bankofamerica.com/en-us/students/job-detail/15356/global-research-summer-analyst-program-2028-new-york-new-york-united-states) | Bank of America | New York, NY | Yes | Not shown |
+| [2028 Blackstone Strategic Partners, Investment Summer Analyst](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Strategic-Partners--Investment-Summer-Analyst_46894) | Blackstone | New York, NY | Yes | Not shown |
+| [2028 Blackstone Real Estate Debt Strategies Summer Analyst](https://www.bellavego.com/jobs/blackstone-2028-blackstone-real-estate-debt-strategies-summer-analyst-f97dc61) | Blackstone | New York, NY | Check | Not shown |
+| [2028 Blackstone Real Estate ICS Summer Analyst](https://www.bellavego.com/jobs/blackstone-2028-blackstone-real-estate-ics-summer-analyst-d0d0d40) | Blackstone | New York, NY | Check | Not shown |
+| [2028 Equity Research Summer Analyst Program (New York)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22673-2028-Equity-Research-Summer-Analyst-Program-New-York/en-GB) | Morgan Stanley | New York, NY | Yes | Not shown |
+| [2028 Financial Resources and Strategy Summer Analyst Program (New York)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22675-2028-Financial-Resources-and-Strategy-Summer-Analyst-Program-New-York/en-GB) | Morgan Stanley | New York, NY | Yes | Not shown |
+| [2028 Firm Strategy & Execution Summer Analyst Program (New York)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22551-2028-Firm-Strategy-Execution-Summer-Analyst-Program-New-York/en-GB) | Morgan Stanley | New York, NY | Yes | Not shown |
+| [2028 Fixed Income Research Summer Analyst Program (New York)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22680-2028-Fixed-Income-Research-Summer-Analyst-Program-New-York/en-GB) | Morgan Stanley | New York, NY | Yes | Not shown |
+| [2028 Fund Services Summer Analyst Program (New York & Purchase)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22688-2028-Fund-Services-Summer-Analyst-Program-New-York-Purchase/en-GB) | Morgan Stanley | Multiple | Yes | Not shown |
+| [2028 Institutional Equity Derivatives Trading & Structuring Summer Analyst Program (New Yo](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22693-2028-Institutional-Equity-Derivatives-Trading-Structuring-Summer-Analyst-Program-New-York/en-GB) | Morgan Stanley | New York, NY | Yes | Not shown |
+| [2028 Institutional Equity Summer Analyst Program (New York)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22698-2028-Institutional-Equity-Summer-Analyst-Program-New-York/en-GB) | Morgan Stanley | New York, NY | Yes | Not shown |
+| [2028 Global Markets Summer Analyst Program](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1584-2028-Global-Markets-Summer-Analyst-Program/en-GB) | Nomura | New York, NY | Yes | Not shown |
+| [2028 Sales & Trading Summer Analyst – Instinet](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1588-2028-Sales-Trading-Summer-Analyst-Instinet/en-GB) | Nomura | New York, NY | Yes | Not shown |
+| [Global Markets Public Sector Banking Summer Credit Analyst Program -2028](https://careers.bankofamerica.com/en-us/students/job-detail/15361/global-markets-public-sector-banking-summer-credit-analyst-program-2028-multiple-locations) | Bank of America | Multiple | Yes | Not shown |
+| [2028 Global Capital Markets Summer Analyst Program (Menlo Park)](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22510-2028-Global-Capital-Markets-Summer-Analyst-Program-Menlo-Park/en-GB) | Morgan Stanley | Menlo Park, CA | Yes | Not shown |
+| [2028 Equity Research Summer Analyst (Internship)](https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/XMLNAME-2028-Equity-Research-Summer-Analyst--Internship-_R0123158-1) | Truist | Multiple | Yes | Not shown |
+| [2028 Project Finance Summer Analyst (Internship)](https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/XMLNAME-2028-Project-Finance-Summer-Analyst--Internship-_R0123164-1) | Truist | Atlanta, GA | Yes | Not shown |
